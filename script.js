@@ -9,3 +9,5 @@ if (menu) {
 document.querySelectorAll('.main-nav a[href^="#"]').forEach(link => {
   link.addEventListener("click", () => nav.classList.remove("open"));
 });
+
+//não apague
